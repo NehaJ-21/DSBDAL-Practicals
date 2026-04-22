@@ -1,0 +1,70 @@
+DSBDAL prac 1 
+
+import pandas as pd
+
+df = pd.read_csv("/mnt/c/Users/HP/Desktop/titanic.csv")
+
+print(df.head())
+
+ or 
+
+import pandas as pd
+
+# Load dataset
+df = pd.read_csv("titanic.csv")
+
+# Display first 5 rows
+print("First 5 rows:")
+print(df.head())
+
+# Statistical summary
+print("\nDescription:")
+print(df.describe())
+
+# Shape of dataset
+print("\nShape:")
+print(df.shape)
+
+# Data types
+print("\nData Types:")
+print(df.dtypes)
+
+# Fill missing values in Age column
+df['Age'] = df['Age'].fillna(df['Age'].mean())
+
+# Convert Survived column to category
+df['Survived'] = df['Survived'].astype('category')
+
+# Convert Sex column: male = 0, female = 1
+df['Sex'] = df['Sex'].map({'male': 0, 'female': 1})
+
+print("\nUpdated Data:")
+print(df.head())
+
+# Display first 5 rows
+print("First 5 rows:")
+print(df.head())
+
+# Statistical summary
+print("\nDescription:")
+print(df.describe())
+
+# Shape of dataset
+print("\nShape:")
+print(df.shape)
+
+# Data types
+print("\nData Types:")
+print(df.dtypes)
+
+# Fill missing values in Age column
+df['Age'] = df['Age'].fillna(df['Age'].mean())
+
+# Convert Survived column to category
+df['Survived'] = df['Survived'].astype('category')
+
+# Convert Sex column: male = 0, female = 1
+df['Sex'] = df['Sex'].map({'male': 0, 'female': 1})
+
+print("\nUpdated Data:")
+print(df.head())

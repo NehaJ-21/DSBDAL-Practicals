@@ -1,0 +1,24 @@
+Dsbadal practical 3 
+
+import pandas as pd
+
+# Load dataset
+df = pd.read_csv("iris.csv")
+
+or 
+
+df = pd.read_csv("/mnt/c/Users/HP/Desktop/iris.csv")
+print(df.head())
+
+# Display first 5 rows
+print(df.head())
+
+# Group by species
+grouped = df.groupby('species')
+
+# Create combined table (mean values)
+result = grouped.mean()
+
+# Display nicely
+print("\nGrouped Data (Mean Values):\n")
+print(result)
